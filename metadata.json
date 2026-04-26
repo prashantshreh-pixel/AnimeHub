@@ -1,0 +1,6 @@
+{
+  "name": "AnimaHub",
+  "description": "The ultimate social platform for anime fans to share fan art, join discussions, and showcase their otaku profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["social", "art_sharing", "forum"]
+}
